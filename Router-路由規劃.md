@@ -17,7 +17,7 @@
 
 **Example:**
 * 相簿模式 /album
-* 文章列表 /article
+* 文章列表 /articles
 
 ***
 ### 子頁面 
@@ -27,16 +27,16 @@
 在文章重疊的時候按上一頁就會按照路由 文章C->文章B->... 直到回到最初頁面。
 
 **Example:**
-* 單篇文章 /article?serial=999999
-* 單圖片 /album/image?id=999999  
-* 推文 /article?serial=999999&push
+* 單篇文章 /articles/article/:serial
+* 單圖片 /album/image/:image_id
+* 推文 /articles/article/:serial/push
 
 * 正在閱讀 No.999999，由 No.333, No.222, No.111 一路導向過來  
-  **nested** /article?serial=999999&tail=111,222,33,999999
+  **nested** /articles/article/999999?tail=111,222,33,999999
 
 ***
 ### Popup
 具有功能性的浮動面板，如發文面板、編輯文章面板等
 
 **Example:**
-* 在文章列表開啟發文面板 /article?newpost
+* 在文章列表開啟發文面板 /article#newpost
