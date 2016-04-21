@@ -28,4 +28,4 @@
 具有功能性的浮動面板，如發文面板、編輯文章面板等
 
 **Example:**
-* /article&newpost=true
+* 在文章列表開啟發文面板 /article?newpost=true
