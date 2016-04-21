@@ -19,13 +19,14 @@
 **Example:**
 * 單篇文章 /article?serial=999999
 * 單圖片 /album/image?id=999999  
+* 推文 /article?serial=999999&push
 
 * 正在閱讀 No.999999，由 No.333, No.222, No.111 一路導向過來  
-  **nested** /article?serial=999999&tail=111,222,333,999999
+  **nested** /article?serial=999999&tail=111,222,33,999999
 
 ***
 ### Popup
 具有功能性的浮動面板，如發文面板、編輯文章面板等
 
 **Example:**
-* 在文章列表開啟發文面板 /article?newpost=true
+* 在文章列表開啟發文面板 /article?newpost
