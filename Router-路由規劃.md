@@ -3,8 +3,8 @@
 ### 頁面結構
 由於頁面結構設計 Router 必須能夠描述
 
-    <iron-pages> <!-- 頁面群組:外層 -->
-       <iron-pages> <!-- 頁面群組:內層 -->
+    <iron-pages>         <!-- 頁面群組:外層 -->
+       <iron-pages>          <!-- 頁面群組:內層 -->
            <moe-article-page>   <!-- 文章列表 -->
            <moe-album-page>     <!-- 相簿模式 -->
        <album-image-page>    <!-- 圖片顯示 -->
