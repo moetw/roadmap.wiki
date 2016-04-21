@@ -1,5 +1,13 @@
 規劃路由該長什麼樣子
 
+### 頁面結構
+    <iron-pages id=outer>
+       <iron-pages id=inner>
+           <moe-article-page>
+           <moe-album-page>
+       <album-image-page>
+       <article-reader-page>
+
 ***
 
 ### 主頁面 Pages
