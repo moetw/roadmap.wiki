@@ -20,7 +20,7 @@
 * 單篇文章 /article?serial=999999
 * 單圖片 /album/image?id=999999  
 
-* 正在閱讀 No.999999，由 No.333, No.222, No.111 一路導向過來
+* 正在閱讀 No.999999，由 No.333, No.222, No.111 一路導向過來  
   **nested** /article?serial=999999&tail=111,222,333,999999
 
 ***
